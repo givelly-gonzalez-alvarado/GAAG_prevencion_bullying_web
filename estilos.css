@@ -34,3 +34,37 @@ footer {
     padding: 18px;
     background: #ece5ed;
 }
+
+/*ESTILOS PARA LOGO*/
+.logo-header{
+    max-width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+} 
+
+
+/* ESTILOS PARA LA IMAGEN DEL BODY*/
+.imagen-body {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+/* ESTILOS PARA LA TABLA */
+table {
+    width: 100%;
+    margin-top: 15px;
+    background-color: #ffffff;
+}
+/*ENCABEZADOS DE TABLA*/
+th {
+    background-color: #8e246f;
+    color: #ffffff;
+    padding: 10px;
+}
+/*CELDAS DE DATOS*/
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}

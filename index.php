@@ -13,43 +13,81 @@
 <body>
     <!--AQUI ESTA EL ENCABEZADO-->
     <header>
+        <!--LOGO-->
+        <img src="imagenes/bullying.jpeg" alt="Logo Stop Bullying" class="logo-header">
         <!--TITULO PRINCIPAL DE LA PAGINA-->
-        <h1>Hablemos del bullying</h1>
+        <h1>Stop al Bullying con el CBTis 49</h1>
         <!--AQUI PUEDE SER COMO UN SUBTITULO O ALGUN TEXTO DESCRIPTIVO-->
-        <p>Una comunidad segura comienza con el respeto.</p>
+        <p>En el CBTis 49 no humillamos, no excluimos, no nos reimos del otro, aqui nos apoyamos
+            y le decimos STOP al Bullying.</p>
     </header>
-<!--CCONTENIDO DE LA PAGINA WEB-->
+    
     <main>
         <section>
             <!--TITULO-->
             <h2>¿Qué es el bullying?</h2>
+            <!--IMAGEN DENTRO DE BODY-->
+            <img src="imagenes/images.jpeg" alt="Hablemos del bullying" class="imagen-body">
             <!--PARRAFO-->
-            <p>Es una conducta agresiva que se repite y en la que existe un desequilibrio de poder.
-            Puede ser física, verbal, social o digital.</p>
+            <p>Es cualquier tipo de maltrato, acoso que siempre esta presente de una persona 
+                hacia otra dentro de la escuela y en cualquier otro lugar, pasa normalmente cuando
+                alguien se siente superior o mas fuerte para lastimar, burlarse 
+                o aislar a una persona sin ninguna razon.</p>
         </section>
+<!--TABLA-->
+        <section>
+            <h2>Tipos de Acoso Escolar</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Categoria</th>
+                        <th>Descripcion</th>
+                        <th>Ejemplo en la Escuela</th>
+                    </tr>
+            </thead>
+            <tbody>   
+                <tr>
+                    <td>Fisico</td>
+                    <td>Agresiones al cuerpo o objetos personales</td>
+                    <td>Empujones, malas señas, insultos o esconder mochilas</td>
+                </tr>
+                <tr>
+                    <td>Verbal</td>
+                    <td>Expresiones para humillar o dañar</td>
+                    <td>Poner apodos feos, insultar o hacer burlas</td>
+                </tr>
+                <tr>
+                    <td>Ciberacoso</td>
+                    <td>Acoso por redes socuales o mensajes</td>
+                    <td>Subir fotos sin permiso o difundir chismes</td>
+                </tr>
+        </tbody>
+    </table>
+</section>
 
         <section>
             <h2>¿Qué podemos hacer?</h2>
             <ul>
                 <!--ESTO HACE ELEMENTOS INDIVIDUALES EN LA PAGINA-->
-                <li>No compartir burlas, amenazas ni contenido humillante.</li>
-                <li>Apoyar a quien esté pasando por una situación difícil.</li>
-                <li>Guardar evidencias de ciberacoso sin difundirlas.</li>
-                <li>Informar a una persona adulta de confianza o al personal escolar.</li>
+                <li>Si vemos alguna injusticia o burla no reirnos ni mucho menos sumarnos a ella.</li>
+                <li>Apoyar a la persona que la este pasando mal.</li>
+                <li>Guardar cualquier evidencia si sufres o te enteraste que alguien sufre de bullying.</li>
+                <li>Pide ayuda a un maestro, tutor, o prefecto del CBTis 49.</li>
             </ul>
         </section>
 
         <section>
             <h2>Mensaje para promover el respeto</h2>
-            <p>Las diferencias no justifican la violencia. Escuchar, acompañar y pedir ayuda
-            puede marcar la diferencia.</p>
+            <p>Aprender a convivir con empatia y tolerancia nos beneficia a todos, controla tus emociones
+                y aprende a que la gente no tiene la culpa de como te sientas, nunc a te 
+                quedes callado, pedir ayuda a tiempo puede cambiar el dia de alguien.</p>
             <!--ES EL ENLACE QUE LLEVA A LA PERSONA A LA PAGINA WEB-->
             <p><a href="contacto.php">Enviar un mensaje general de convivencia</a></p>
         </section>
     </main>
-    <!--PIE DE PAGINA-->
+    <!--FOODER CON COPYRIGHT-->
     <footer>
-        <p>Proyecto escolar de prevención y convivencia.</p>
+        <p>&copy; Ariadne Givelly Gonzalez Alvarado - CBTis 49. Proyecto escolar de prevencion al bullying.</p>
     </footer>
 </body>
 </html>
