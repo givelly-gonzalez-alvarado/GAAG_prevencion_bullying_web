@@ -89,7 +89,7 @@ GAAG_prevencion_bullying/
 2. **Iniciar Servidores en XAMPP Control Panel:** Iniciar Apache y MySQL.
 3. **Importar Base de Datos:**
    * Entrar a `http://localhost/phpmyadmin`.
-   * Crear base de datos local gaag_cbtis_bullyin e importar gaag_cbtis_bullying.sql
+   * Crear base de datos local gaag_cbtis_bullyin e importar gaag_cbtis__bullying.sql
 4. **Verificar `db.php` Local:**
    ```php
    $host = 'localhost';
@@ -101,33 +101,42 @@ GAAG_prevencion_bullying/
 
 ---
 
-## 🚀 6. Guía de Despliegue en Producción (InfinityFree + FileZilla)
+## 🚀 6. Guía de Despliegue en Producción (InfinityFree + Administrador de Archivos Web)
 
-1. **Crear Base de Datos Remota:** En InfinityFree ⟶ MySQL Databases ⟶ Abrir phpMyAdmin ⟶ Ejecutar script SQL de la tabla.
+1. **Crear Base de Datos Remota:** En InfinityFree ⟶ MySQL Databases ⟶ Crear la base if0_43254043_GAAG_prevencion_bullying22 ⟶ Abrir PHPMyadmin ⟶ Importar gaag_cbtis_bullying.sql .
 2. **Actualizar `db.php` para Producción:**
    ```php
-   $host     = "sqlXXX.infinityfree.com";
-   $dbname   = "epiz_XXXX_web";
-   $user     = "epiz_XXXX";
+   $host     = "sql305.infinityfree.com";
+   $dbname   = "if0_43254043_GAAG_prevencion_bullying22";
+   $user     = "if0_43254043";
    $password = "CLAVE_ASIGNADA";
    ```
-3. **Subir por FTP en FileZilla:**
-   * Conectar con Servidor FTP (`ftpupload.net`), Usuario (`epiz_XXXX`), Puerto 21.
-   * Transferir todos los archivos locales dentro de la carpeta pública **`htdocs`**.
-   * Confirmar que el archivo inicial sea `index.php`.
+3. **Subir archivos mediante el administrador de archivos (File Manager):**
+   * Entrar al panel de infinityfree y abrir el administrador de archivos 
+   * Transferir todos los archivos locales dentro de la carpeta publica htdocs
+   * Confirmar que el archivo inicial sea index.php y verificar el acceso en http://misuperproyecto.infinityfreeapp.com
 
 ---
 
 ## 🛡️ 7. Arquitectura de Datos y Seguridad Web
 
-### 7.1 Esquema de la Tabla `mensajes`
+### 7.1 Esquema de la Tabla 1 `mensajes_contacto`
 |    Campo  |       Tipo     |     Llave   |           Descripción            |
-| :--- | :--- | :--- | :--- |
+| :---      | :---           | :---        | :---                             |
 | `id`      | `INT`          | Primary Key | Autoincremental                  |
+| `nombre`  | `VARCHAR(50)`  | NOT NULL    | Nombre del usuario o anonimo     |
 | `mensaje` | `VARCHAR(500)` | NOT NULL    | Texto ingresado por el usuario   |
-| `fecha`   | `TIMESTAMP`    | DEFAULT     | Timestamp de registro automático |
+| `fecha`   | `TIMESTAMP`    | DEFAULT     | Timestamp de registro automatico |
 
-### 7.2 Medidas de Seguridad
+### 7.2 Esquema de la Tabla 2 `formulario`
+|    Campo  |       Tipo     |     Llave   |           Descripción                       |
+| :---      | :---           | :---        | :---                                        |
+| `id`      | `INT`          | Primary Key | Autoincremental                             |
+| `nombre`  | `VARCHAR(100)` | NOT NULL    | Nombre del estudiante                       |
+| `apellido`| `VARCHAR(100)` | NOT NULL    | Apellido del estudiante                     |
+| `p1`a`p10`| `VARCHAR(255)` | NOT NULL    | Respuesta de las 10 preguntas de la encuesta|
+
+### 7.3 Medidas de Seguridad
 1. **Consultas Preparadas PDO:** Evitan la manipulación directa de sentencias SQL en PHP.
 2. **Sanitización XSS:** Aplicación de `htmlspecialchars()` en salidas de texto.
 3. **Validación Doble Capa:** HTML5 en cliente + PHP en servidor.
@@ -136,8 +145,8 @@ GAAG_prevencion_bullying/
 
 ## 📊 8. Control de Calidad: Pruebas y Rendimiento
 
-* **Pruebas Funcionales:** Verificación de envíos correctos y bloqueo de campos vacíos.
-* **Auditoría Lighthouse:** Puntuación de rendimiento \(\ge 85\), carga \(< 3\) segundos e imágenes optimizadas en WebP.
+* **Pruebas Funcionales y de seguridad:** Verificacion de envios correctos, bloqueo de campos vacios y limite de 500 caracteres.
+* **Rendimiento y diseño:** Tiempo de carga rapida en menos de 5 segundos y correcta visualizacion en la computadora y en los celulares.
 
 ---
 
@@ -154,4 +163,5 @@ git push origin main
 
 ## 📝 10. Conclusiones
 
-Documentación técnica estructurada para mantener la trazabilidad, seguridad y despliegue del proyecto web.
+En conclusion este proyecto nos sirvio para aprender como realizar paginas web desde el interior de los codigos hasta ponerla en internet para que cualquier persona pueda verla. Nosotras teniamos la idea de que era mas sencillo, no contabamos con que detras de una pagina bonita en internet, habia toda una estructura definida paso por paso y que no es solo presionar un boton que diga "publicar en internet", si no que es todo un proceso donde no solo trabajas con una herramienta, si no que todo este proceso lleva de la mano mas de ellas. Este proyecto tambien nos hara tener a nosotras mas empatia por las personas al conocer su contexto de vida o por lo que estan pasando respecto al bullying o cualquier agresion por medio de los mensajes. Esperemos que todo funcione bien y que las personas que ingresen a nuestra pagina se sientan en confiadas. 
+ATTE: Ariadne Gonzalez y Camila Cazares <3.
