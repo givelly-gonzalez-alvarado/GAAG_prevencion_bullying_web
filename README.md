@@ -13,7 +13,7 @@
   * `[Cazares Gama Camila - Rol: Frontend / UI Designer]`
 * **Grupo y Turno:** `[5to Semestre - Grupo F (T/M)]`
 * **Profesor(a):** `[Dunia Luna Martinez]`
-* **Enlace al Repositorio en GitHub:** `[Insertar enlace al repositorio de GitHub]`
+* **Enlace al Repositorio en GitHub:** `[https://github.com/givelly-gonzalez-alvarado/GAAG_prevencion_bullying_web.git]`
 * **Enlace al Sitio Web Publicado:** `[http://misuperproyecto.infinityfreeapp.com]`
 
 ---
