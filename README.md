@@ -13,8 +13,8 @@
   * `[Cazares Gama Camila - Rol: Frontend / UI Designer]`
 * **Grupo y Turno:** `[5to Semestre - Grupo F (T/M)]`
 * **Profesor(a):** `[Dunia Luna Martinez]`
-* **Enlace al Repositorio en GitHub:** `[https://github.com/givelly-gonzalez-alvarado/GAAG_prevencion_bullying_web.git]`
-* **Enlace al Sitio Web Publicado:** `[http://misuperproyecto.infinityfreeapp.com]`
+* **Enlace al Repositorio en GitHub:** https://github.com/givelly-gonzalez-alvarado/GAAG_prevencion_bullying_web.git
+* **Enlace al Sitio Web Publicado:** http://misuperproyecto.infinityfreeapp.com
 
 ---
 
@@ -84,20 +84,20 @@ GAAG_prevencion_bullying/
 1. **Clonar Repositorio:**
    ```bash
    cd C:/xampp/htdocs/
-   git clone [URL-DE-TU-REPOSITORIO]
+   git clone https://github.com/givelly-gonzalez-alvarado/GAAG_prevencion_bullying_web.git
    ```
 2. **Iniciar Servidores en XAMPP Control Panel:** Iniciar Apache y MySQL.
 3. **Importar Base de Datos:**
    * Entrar a `http://localhost/phpmyadmin`.
-   * Crear base de datos local e importar `schema.sql`.
+   * Crear base de datos local gaag_cbtis_bullyin e importar gaag_cbtis_bullying.sql
 4. **Verificar `db.php` Local:**
    ```php
    $host = 'localhost';
-   $dbname = 'cbtis_web';
+   $dbname = 'gaag_cbtis__bullying';
    $user = 'root';
    $password = '';
    ```
-5. **Prueba en Navegador:** Abrir `http://localhost/tu_proyecto/index.php`.
+5. **Prueba en Navegador:** Abrir http://localhost/GAAG_prevencion_bullying/index.php.
 
 ---
 
