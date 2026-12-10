@@ -1,70 +1,160 @@
-/*CONFIGURACION DE TODA LA PAGINA (GENERAL)*/
+/* CONFIGURACION GENERAL DE LA PAGINA */
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Arial, sans-serif;
     line-height: 1.6;
-    color: #292929;
-    background: #f7f4f8;
+    color: #3a3540;
+    background-color: #f3f7fc; /* Azul pastel muy clarito de fondo */
 }
-/*ESTILOS DEL ENCABEZADO*/
+
+/* ENCABEZADO EN TONO MORADO Y ROSA PASTEL */
 header {
-    background: #8e246f;
-    color: white;
+    background: linear-gradient(135deg, #c8a2c8, #f4b6c2); /* Degradado lila y rosita clarito */
+    color: #3a2342;
     text-align: center;
-    padding: 28px 16px;
+    padding: 30px 16px;
+    border-bottom: 4px solid #fff3b0; /* Línea decorativa amarillo pastel */
 }
-/*ESTILOS DEL CONTENEDOR*/
+
+header h1 {
+    margin: 10px 0 5px 0;
+    color: #4a235a;
+}
+
+/* CONTENEDOR PRINCIPAL */
 main {
     max-width: 850px;
     margin: 24px auto;
     padding: 0 16px;
 }
+
+/* TARJETAS DE SECCION */
 section {
-    background: white;
-    padding: 18px;
-    margin-bottom: 18px;
-    border-radius: 10px;
-}
-/*ESPECIFICA LOS ESTILOS*/
-h2 { color: #8e246f; }
-a { color: #7a1d61; font-weight: bold; }
-/*ESTILOS PARA EL PIE DE PAGINA*/
-footer {
-    text-align: center;
-    padding: 18px;
-    background: #ece5ed;
+    background-color: #ffffff;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    border-top: 5px solid #b5d8eb; /* Borde superior azul cielo pastel */
+    box-shadow: 0 4px 12px rgba(155, 130, 175, 0.12);
 }
 
-/*ESTILOS PARA LOGO*/
-.logo-header{
-    max-width: 120px;
-    height: auto;
-    margin-bottom: 10px;
-} 
+/* TITULOS Y ENLACES */
+h2 {
+    color: #7d4e91; /* Morado suave */
+    margin-top: 0;
+}
 
-
-/* ESTILOS PARA LA IMAGEN DEL BODY*/
-.imagen-body {
-    max-width: 100%;
-    height: auto;
+a {
+    color: #6a4c93;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #fdf6d8; /* Fondito amarillo pastel en enlaces */
+    padding: 4px 10px;
     border-radius: 8px;
-    margin: 15px 0;
+    display: inline-block;
+    margin: 4px 0;
+}
+
+a:hover {
+    background-color: #f4b6c2; /* Cambia a rosita al pasar el mouse */
+    color: #3a2342;
+}
+
+/* IMAGEN DEL ENCABEZADO (LOGO CON MARCO) */
+.logo-header {
+    width: 130px;
+    height: 130px;
+    object-fit: cover; /* Evita que la imagen se aplaste o estire */
+    border-radius: 50%; /* La hace circular */
+    border: 4px solid #ffffff; /* Marco blanco */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    margin-bottom: 10px;
+}
+
+/* IMAGEN DENTRO DEL CUERPO (CON MARCO TIPO FOTO) */
+.imagen-body {
+    display: block;
+    max-width: 340px;
+    width: 100%;
+    height: auto;
+    margin: 15px auto; /* La centra automáticamente */
+    padding: 6px;
+    background-color: #fff9db; /* Marco interior amarillo pastel */
+    border: 3px solid #f4b6c2; /* Borde exterior rosita */
+    border-radius: 14px;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
 }
 
 /* ESTILOS PARA LA TABLA */
 table {
     width: 100%;
+    border-collapse: collapse;
     margin-top: 15px;
     background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
 }
-/*ENCABEZADOS DE TABLA*/
+
 th {
-    background-color: #8e246f;
+    background-color: #b892ff; /* Moradito pastel */
     color: #ffffff;
-    padding: 10px;
+    padding: 12px;
+    text-align: left;
 }
-/*CELDAS DE DATOS*/
+
 td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eadcf8;
+}
+
+tr:nth-child(even) {
+    background-color: #faf6ff; /* Filas alternadas lila súper suave */
+}
+
+/* ESTILOS PARA FORMULARIOS Y BOTONES */
+input[type="text"],
+textarea {
+    width: 95%;
+    max-width: 450px;
     padding: 10px;
-    border: 1px solid #ddd;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 2px solid #d8c2ef;
+    border-radius: 8px;
+    background-color: #fcfaff;
+    font-family: inherit;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #f497b6; /* Se ilumina en rosita al escribir */
+    background-color: #ffffff;
+}
+
+input[type="submit"] {
+    background-color: #a2d2ff; /* Botón azul pastel */
+    color: #2b2d42;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px 22px;
+    border: 2px solid #7ab8f5;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #f4b6c2; /* Cambia a rosita pastel al pasar el cursor */
+    border-color: #e58ea0;
+}
+
+/* PIE DE PAGINA */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e8dff5; /* Lila pastel suave */
+    color: #4a235a;
+    border-top: 3px solid #b5d8eb;
+    margin-top: 30px;
 }
